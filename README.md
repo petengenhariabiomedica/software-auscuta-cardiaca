@@ -12,4 +12,4 @@
 | Modelos de CNN's | Ana Julia, Maria Luisa, Nícholas |
 
 ## Modo de uso
-&emsp;Primeiramente foi separdo em três grupos focados em entender o pré processamento, a extração de caracteristicas e os modelos de CNN que tratem da melhor forma o sinal. Em cada uma das pastas existirá uma pasta /docs que habrigará os artigos que explicam ou auxiliam ou baseam essa montagem. Também haverá um arquivo .md chamdo resumo onde será colocado resumos dos artigos lidos para facilitar buscas.
+&emsp;Primeiramente foi separdo em três grupos focados em entender o pré processamento, a extração de caracteristicas e os modelos de CNN que tratem da melhor forma o sinal. Em cada uma das pastas existirá uma pasta /docs que abrigará os artigos que explicam ou auxiliam ou baseam essa montagem. Também haverá um arquivo .md chamdo resumo onde será colocado resumos dos artigos lidos para facilitar buscas.
